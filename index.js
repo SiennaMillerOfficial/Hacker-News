@@ -2,8 +2,8 @@
 const { chromium } = require("playwright");
 
 async function sortHackerNewsArticles() {
-  // launch browser
-  const browser = await chromium.launch({ headless: false});
+  // launch browser (no window by default; run with HEADED=1 to watch it)
+  const browser = await chromium.launch({ headless: process.env.HEADED !== "1" });
   const context = await browser.newContext();
   const page = await context.newPage();
 
