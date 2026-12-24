@@ -1,9 +1,11 @@
 {
   "name": "hacker-news",
   "version": "1.0.0",
-  "description": "",
+  "description": "Checks that the newest Hacker News articles are sorted from newest to oldest",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "start": "node index.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",

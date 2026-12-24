@@ -1,4 +1,3 @@
-// EDIT THIS FILE TO COMPLETE ASSIGNMENT QUESTION 1
 const { chromium } = require("playwright");
 
 async function sortHackerNewsArticles() {
@@ -44,15 +43,15 @@ async function sortHackerNewsArticles() {
   const first100 = timestamps.slice(0, 100);
 
 
-   // PRINT THE ARTICLES
-    console.log("\n========== First 100 Articles ==========\n");
+  // PRINT THE ARTICLES
+  console.log("\n========== First 100 Articles ==========\n");
 
-    first100.forEach((time, index) => {
-      const readableDate = new Date(time * 1000);
-      console.log(
-        `${index + 1}. Unix: ${time} | Date: ${readableDate}`
-      );
-    });
+  first100.forEach((time, index) => {
+    const readableDate = new Date(time * 1000);
+    console.log(
+      `${index + 1}. Unix: ${time} | Date: ${readableDate}`
+    );
+  });
   await browser.close();
 
   // CHECK THE ORDER: every article must be the same age or older than the one before it
