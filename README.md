@@ -23,15 +23,15 @@ npx playwright install chromium
 ## Run
 
 ```bash
-node index.js
+npm start
 ```
 
 The browser runs without a window by default. To watch it, set `HEADED=1`:
 
 ```bash
-HEADED=1 node index.js          # macOS, Linux, Git Bash
+HEADED=1 npm start          # macOS, Linux, Git Bash
 ```
 
 ```powershell
-$env:HEADED = "1"; node index.js   # Windows PowerShell
+$env:HEADED = "1"; npm start   # Windows PowerShell
 ```
